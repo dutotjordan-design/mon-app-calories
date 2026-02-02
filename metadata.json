@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Calorie Tracker",
+  "description": "An interactive calorie tracking application using Gemini AI for multimodal food analysis and personalized TDEE calculations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
